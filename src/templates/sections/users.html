@@ -1,0 +1,32 @@
+{% from "components/card.html" import render_card %}
+
+<div class="container">
+  <header class="section-header">
+    <h2>Clientes</h2>
+
+    <p class="section-subtitle">
+      Nossos Usuários
+    </p>
+
+    <p class="section-description">
+      Conheça alguns dos clientes que confiam na TechFlow<br />
+      para impulsionar seus projetos digitais.
+    </p>
+  </header>
+
+  <div class="user-cards">
+    {% if users %}
+      {% for user in users %}
+        {{ render_card(
+          user.picture.large,
+          "Foto de " ~ user.name.first ~ " " ~ user.name.last,
+          user.name.first ~ " " ~ user.name.last,
+          user.email,
+          true
+        ) }}
+      {% endfor %}
+    {% else %}
+      <p class="users-empty">Não foi possível carregar os usuários no momento.</p>
+    {% endif %}
+  </div>
+</div>

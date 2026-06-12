@@ -1,0 +1,142 @@
+/* =========================
+   ABOUT 
+========================= */
+
+.about {
+  padding: 10rem 0;
+}
+
+.about .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8rem;
+}
+
+
+.about-content {
+  width: 50%;
+}
+
+/* HEADER TEXT */
+.about-highlight {
+  margin-bottom: 3.2rem;
+
+  font-size: 5rem;
+  font-weight: 800;
+  line-height: 1.1;
+
+  color: var(--color-text-primary);
+}
+
+.about-highlight span {
+  color: var(--color-primary);
+}
+
+/* DESCRIPTION */
+.about-description {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.about-description p {
+  color: var(--color-text-secondary);
+
+  font-size: 1.8rem;
+  line-height: 1.8;
+}
+
+.about-cards {
+  width: 50%;
+  min-height: 50rem;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1024px) {
+  .about {
+    padding: 8rem 0;
+  }
+
+  .about .container {
+    gap: 5rem;
+  }
+
+  .about-highlight {
+    font-size: 3rem;
+  }
+
+  .about-description p {
+    font-size: 1.6rem;
+  }
+
+  .about-cards {
+    min-height: 40rem;
+    gap: 1.6rem;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  .about .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-content {
+    width: 100%;
+  }
+
+.about-cards {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 1.2rem;
+    width: 100%;
+    min-height: 30rem;
+  }
+  .about-description p {
+   text-align: center;
+  }
+  .about-highlight {
+    font-size: 3.6rem;
+  }
+
+  .about-description {
+    align-items: center;
+  }
+}
+
+
+/* =========================
+  MOBILE SMALL SCREENS
+========================= */
+@media (max-width: 375px) {
+  .about {
+    padding: 6rem 0;
+  }
+
+  .about-highlight {
+    font-size: 2.6rem;
+    line-height: 1.2;
+  }
+
+  .about-description p {
+    font-size: 1.4rem;
+    line-height: 1.7;
+  }
+
+  .about-cards {
+    min-height: auto;
+  }
+}

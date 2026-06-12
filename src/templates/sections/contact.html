@@ -1,0 +1,49 @@
+<div class="container">
+  <div class="contact">
+
+    <header class="section-header">
+      <h2 id="contact-title">Contato</h2>
+
+      <p class="section-subtitle">Vamos conversar?</p>
+
+      <p class="section-description">
+        Transforme sua ideia em realidade. Envie uma mensagem e nossa equipe<br />
+        entrará em contato em até 24 horas.
+      </p>
+    </header>
+
+    <form
+      id="contact-form"
+      class="contact-form"
+      aria-labelledby="contact-title"
+    >
+      <div class="form-group">
+        <label for="name">Nome</label>
+        <input id="name" name="name" type="text" required />
+      </div>
+
+      <div class="form-group">
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" required />
+      </div>
+
+      <div class="form-group">
+        <label for="message">Mensagem</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+      </div>
+
+      <button type="submit" class="btn">
+        <img src="{{ url_for('static', filename='assets/send.svg') }}" alt="" aria-hidden="true" />
+        Enviar mensagem
+      </button>
+
+      <p
+        id="success-message"
+        class="success"
+        role="status"
+        aria-live="polite"
+      ></p>
+    </form>
+
+  </div>
+</div>

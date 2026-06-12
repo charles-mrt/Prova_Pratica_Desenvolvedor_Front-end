@@ -1,0 +1,78 @@
+/* =========================
+   USERS - BASE
+========================= */
+
+.users .container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10rem;
+}
+
+.user-cards {
+  width: 100%;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 2rem;
+}
+
+.users-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: var(--color-text-secondary);
+  font-size: 1.8rem;
+}
+
+.users-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: var(--color-text-secondary);
+  font-size: 1.8rem;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1024px) {
+  .user-cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  .user-cards {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .users .container {
+    gap: 6rem;
+  }
+
+  .user-cards p {
+    text-align: center;
+  }
+}
+
+/* =========================
+   iPHONE SE
+========================= */
+
+@media (max-width: 375px) {
+  .user-cards {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  .users .container {
+    gap: 5rem;
+  }
+}

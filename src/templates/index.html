@@ -1,0 +1,62 @@
+
+<!-- Template principal da aplicação TechFlow - estrutura modular  -->
+     
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>TechFlow | Soluções Digitais</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/components/header.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/components/card.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/sections/hero.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/sections/about.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/sections/services.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/sections/users.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/sections/contact.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/components/footer.css') }}">
+</head>
+
+<body>
+
+  {% include "components/header.html" %}
+
+  <main>
+    <section id="hero" class="hero">
+      {% include "sections/hero.html" %}
+    </section>
+
+    <section id="about" class="about">
+      {% include "sections/about.html" %}
+    </section>
+
+    <section id="services" class="services">
+      {% include "sections/services.html" %}
+    </section>
+
+    <section id="users" class="users">
+      {% include "sections/users.html" %}
+    </section>
+
+    <section id="contact" class="contact">
+      {% include "sections/contact.html" %}
+    </section>
+  </main>
+
+  {% include "components/footer.html" %}
+
+  <script type="module" src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,118 @@
+/* =========================
+   CARD - BASE
+========================= */
+
+.card {
+  border-radius: 2.4rem;
+  border: 0.1rem solid var(--color-border);
+  background: linear-gradient(
+    135deg,
+    var(--color-background-secondary),
+    var(--color-card)
+  );
+
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+
+  padding: 2rem;
+
+  box-shadow: 0 0.4rem 1.6rem rgba(15, 23, 42, 0.06);
+}
+
+.card img {
+  background: var(--color-background-icon);
+  padding: 1rem;
+  width: 5rem;
+  height: 5rem;
+  border-radius: 1rem;
+}
+
+.card img.card__avatar {
+  background: none;
+  padding: 0;
+  width: 8rem;
+  height: 8rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.card strong {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--color-text-primary);
+}
+
+.card p {
+  font-size: 2rem;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1024px) {
+
+  .card strong {
+    font-size: 2.6rem;
+  }
+
+  .card p {
+    font-size: 1.8rem;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  
+  .card {
+    padding: 2rem;
+    gap: 1.6rem;
+    align-items: center;
+  }
+
+  .card strong {
+    font-size: 2.2rem;
+  }
+
+  .card p {
+    font-size: 1.6rem;
+  }
+}
+
+/* =========================
+  MOBILE SMALL SCREENS
+========================= */
+
+@media (max-width: 375px) {
+  .card {
+    padding: 1.6rem;
+    align-items: center;
+  }
+
+  .card img {
+    width: 4.5rem;
+    height: 4.5rem;
+    padding: 0.8rem;
+  }
+
+  .card img.card__avatar {
+    width: 7rem;
+    height: 7rem;
+    padding: 0;
+  }
+
+  .card strong {
+    font-size: 2rem;
+  }
+
+  .card p {
+    font-size: 1.4rem;
+  }
+}

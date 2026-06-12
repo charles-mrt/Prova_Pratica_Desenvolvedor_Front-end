@@ -1,0 +1,11 @@
+{% macro render_card(icon, alt, title, description, avatar=false) %}
+<div class="card">
+  <img
+    src="{{ icon }}"
+    alt="{{ alt }}"
+    {% if avatar %}class="card__avatar"{% endif %}
+  />
+  <strong>{{ title }}</strong>
+  <p>{{ description }}</p>
+</div>
+{% endmacro %}
